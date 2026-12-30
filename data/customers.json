@@ -1,0 +1,68 @@
+
+{
+  "customers": [
+    {
+      "customer_id": "CUST-1001",
+      "name": "Nimal Perera",
+      "phone": "077-XXX-1001",
+      "package": {
+        "package_id": "PKG-001",
+        "package_name": "Smart 1490",
+        "monthly_price_lkr": 1490,
+        "monthly_data_gb": 30
+      },
+      "data_usage": {
+        "used_gb": 18,
+        "remaining_gb": 12
+      },
+      "billing": {
+        "outstanding_amount_lkr": 1490,
+        "payment_status": "unpaid",
+        "billing_date": "2026-12-01",
+        "due_date": "2026-12-31"
+      }
+    },
+    {
+      "customer_id": "CUST-1002",
+      "name": "Kavindi Silva",
+      "phone": "071-XXX-1002",
+      "package": {
+        "package_id": "PKG-002",
+        "package_name": "Unlimited 1990",
+        "monthly_price_lkr": 1990,
+        "monthly_data_gb": 50
+      },
+      "data_usage": {
+        "used_gb": 35,
+        "remaining_gb": 15
+      },
+      "billing": {
+        "outstanding_amount_lkr": 0,
+        "payment_status": "paid",
+        "billing_date": "2026-12-01",
+        "due_date": "2026-12-31"
+      }
+    },
+    {
+      "customer_id": "CUST-1003",
+      "name": "Kasun Fernando",
+      "phone": "075-XXX-1003",
+      "package": {
+        "package_id": "PKG-003",
+        "package_name": "Basic 990",
+        "monthly_price_lkr": 990,
+        "monthly_data_gb": 15
+      },
+      "data_usage": {
+        "used_gb": 10,
+        "remaining_gb": 5
+      },
+      "billing": {
+        "outstanding_amount_lkr": 990,
+        "payment_status": "unpaid",
+        "billing_date": "2026-12-01",
+        "due_date": "2026-12-31"
+      }
+    }
+  ]
+}

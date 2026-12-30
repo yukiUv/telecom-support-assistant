@@ -25,6 +25,6 @@ def root():
 def health_check():
     return {
         "status": "healthy",
-        "application": "Telecom Support Assistant",
-        "Version": "0.1.1",
+        "application": app.title,
+        "Version": app.version,
     }
