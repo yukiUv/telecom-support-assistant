@@ -1,4 +1,4 @@
-def chunk_document(
+def chunk_documents(
         documents: list[dict[str,str]],
         chunk_size: int = 500,
         overlap: int = 50,
